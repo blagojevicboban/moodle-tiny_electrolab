@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 (2026-12-03)
+
+- Phase E, fault finding (see filter_electrolab). The editor plugin offers the four new fault finding exercises.
+
 ## 0.7.0 (2026-12-03)
 
 - Phase D, op-amps and amplifiers (see filter_electrolab). The editor plugin offers the op-amp and the thirteen new exercises of filter_electrolab 0.7.0.
