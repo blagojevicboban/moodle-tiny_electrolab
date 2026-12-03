@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0 (2026-12-03)
+
+- First stable release (`MATURITY_STABLE`), requiring `filter_electrolab` 1.0.0 (`2026120310`).
+- Added Moodle Plugins Marketplace `description.html` and updated documentation.
+
 ## 0.8.0 (2026-12-03)
 
 - Phase E, fault finding (see filter_electrolab). The editor plugin offers the four new fault finding exercises.
