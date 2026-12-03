@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 (2026-12-03)
+
+- Needs filter_electrolab 0.3.0: semiconductors and their exercises appear in the editor dialog.
+
 ## 0.2.0 (2026-12-03)
 
 - Needs filter_electrolab 0.2.0: the new parts and exercises appear in the editor dialog.
