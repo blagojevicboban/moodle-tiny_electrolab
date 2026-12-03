@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0 (2026-12-03)
+
+- Needs filter_electrolab 0.2.0: the new parts and exercises appear in the editor dialog.
+
 ## 0.1.0 (2026-12-03)
 
 - First alpha. DC circuit simulator (modified nodal analysis) with voltage source, ground, resistor, switch, LED, voltmeter and
