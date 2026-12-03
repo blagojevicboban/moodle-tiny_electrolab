@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0 (2026-12-03)
+
+- Needs filter_electrolab 0.4.0: capacitor, inductor, wave generator, timed switch, the oscilloscope and nine transient exercises
+  appear in the editor dialog.
+
 ## 0.3.0 (2026-12-03)
 
 - Needs filter_electrolab 0.3.0: semiconductors and their exercises appear in the editor dialog.
