@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0 (2026-12-03)
+
+- Phase T, three-phase systems (see filter_electrolab). The editor plugin offers the three-phase source and load and the five three-phase exercises of filter_electrolab 0.6.0.
+
 ## 0.5.0 (2026-12-03)
 
 - Phase C, AC circuits (see filter_electrolab). The editor plugin offers the transformer and the AC exercises of filter_electrolab 0.5.0.
