@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0 (2026-12-03)
+
+- Phase D, op-amps and amplifiers (see filter_electrolab). The editor plugin offers the op-amp and the thirteen new exercises of filter_electrolab 0.7.0.
+
 ## 0.6.0 (2026-12-03)
 
 - Phase T, three-phase systems (see filter_electrolab). The editor plugin offers the three-phase source and load and the five three-phase exercises of filter_electrolab 0.6.0.
