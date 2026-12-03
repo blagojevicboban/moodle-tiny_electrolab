@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0 (2026-12-03)
+
+- Phase C, AC circuits (see filter_electrolab). The editor plugin offers the transformer and the AC exercises of filter_electrolab 0.5.0.
+
 ## 0.4.0 (2026-12-03)
 
 - Needs filter_electrolab 0.4.0: capacitor, inductor, wave generator, timed switch, the oscilloscope and nine transient exercises
