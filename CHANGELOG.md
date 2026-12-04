@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 (2026-12-05)
+
+- Requires `filter_electrolab` 1.1.0 (`2026120500`) and offers its 122 exercises, new parts and editor tools.
+- An inserted circuit shows as a card in the editor, and a double click also opens embeds of a ready-made exercise.
+
 ## 1.0.0 (2026-12-03)
 
 - First stable release (`MATURITY_STABLE`), requiring `filter_electrolab` 1.0.0 (`2026120310`).
