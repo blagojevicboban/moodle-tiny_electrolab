@@ -52,11 +52,12 @@ function showError(bodyEl, message) {
  * @returns {Promise<void>}
  */
 export async function openDialog(editor, existingNode = null) {
+    const existingPreset = existingNode ? existingNode.getAttribute('data-preset') : null;
     const existing = existingNode
         ? parseEmbedAttributes(existingNode.getAttribute('data-circuit'), existingNode.getAttribute('data-mode'),
             existingNode.getAttribute('data-analyzer'))
         : {circuit: null, readOnly: false, analyzer: true};
-    const isEditing = Boolean(existingNode && existing.circuit);
+    const isEditing = Boolean(existingNode && (existing.circuit || existingPreset));
     const maxKb = Math.round(MAX_CIRCUIT_BYTES / 1024);
 
     const [title, saveLabel, readonlyLabel, analyzerLabel, workspaceAria, mountFailedText, tooLargeText] = await Promise.all([
@@ -93,7 +94,7 @@ export async function openDialog(editor, existingNode = null) {
         try {
             await loadWorkspaceStrings();
             workspace = new Workspace(mount, existing.circuit ?
-                {circuit: existing.circuit, showPresets: true} : {preset: 'ohms_law', showPresets: true});
+                {circuit: existing.circuit, showPresets: true} : {preset: existingPreset || 'ohms_law', showPresets: true});
             await workspace.ready;
         } catch (e) {
             workspace = null;
