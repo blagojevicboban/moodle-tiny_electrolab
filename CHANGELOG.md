@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 (2026-12-05)
+
+- Requires `filter_electrolab` 1.1.0 (`2026120500`); the exercise menu offers all 122 built-in exercises.
+- ElectroLab card preview in the TinyMCE editor; a double click on a preset embed opens it for editing.
+
 ## 1.0.0 (2026-12-03)
 
 - First stable release (`MATURITY_STABLE`), requiring `filter_electrolab` 1.0.0 (`2026120310`).
