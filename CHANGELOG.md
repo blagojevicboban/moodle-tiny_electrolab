@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.2 - 2026-12-05 (stable)
+- Restored editor_styles.css, which Moodle loads into the editor. The toolbar icon is drawn as an outline: Moodle CSS filled the shapes.
+
 ## 1.1.1 - 2026-12-05 (stable)
 - New icon (a resistor), different from LogicLab. The embed card styles moved into styles.css, where Moodle loads them into the editor.
 
