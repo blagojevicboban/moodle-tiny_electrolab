@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.1 - 2026-12-05 (stable)
+- New icon (a resistor), different from LogicLab. The embed card styles moved into styles.css, where Moodle loads them into the editor.
+
 ## 1.1.0 (2026-12-05)
 
 - Requires `filter_electrolab` 1.1.0 (`2026120500`); the exercise menu offers all 122 built-in exercises.
