@@ -1,5 +1,7 @@
 # moodle-tiny_electrolab
 
+**Website:** [ElectroLab on CodeLab Edu](https://codelabedu.com/electronics-simulator-moodle) · [playground](https://codelabedu.com/play-electrolab) · [free question packs](https://codelabedu.com/packs)
+
 `tiny_electrolab` adds a TinyMCE toolbar button to build and embed ElectroLab circuits in Moodle pages, books, assignments and forums. Part of the ElectroLab family (`filter_electrolab`, `tiny_electrolab`, `qtype_electrolab`).
 
 Version 1.1.0 (stable) requires `filter_electrolab` 1.1.0 (`2026120500`) and provides access to all 122 built-in exercises (DC networks, semiconductors, transients, AC, three-phase systems, operational amplifiers and fault finding) as well as custom circuit editing directly in the TinyMCE dialog.
